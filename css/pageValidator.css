@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    margin-top: 6rem;
+}
+
+
+/* Student name heading */
+.stud {
+    text-align: center;
+    margin: 2rem 0;
+    padding: 0 20px;
+    color: #1a4567;
+    font-size: 2rem;
+}
+
+/* Main container */
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 20px;
+    gap: 2rem;
+}
+
+/* Main content area */
+main {
+    flex: 1;
+    background-color: white;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+main section {
+    margin-bottom: 3rem;
+}
+
+main h2 {
+    color: #1a4567;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #4ecdc4;
+}
+
+main h3 {
+    color: #2c3e50;
+    margin: 1.5rem 0 1rem;
+}
+
+/* Sidebar navigation */
+aside {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    min-width: 250px;
+    height: fit-content;
+}
+
+aside h3 {
+    color: #1a4567;
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #4ecdc4;
+}
+
+.top-level-ul {
+    list-style: none;
+}
+
+.top-level-ul > li {
+    margin-bottom: 1.5rem;
+    font-weight: bold;
+    color: #1a4567;
+}
+
+.top-level-ul ul {
+    list-style: none;
+    margin-top: 0.5rem;
+    padding-left: 1rem;
+}
+
+.top-level-ul ul li {
+    margin: 0.7rem 0;
+    position: relative;
+    padding-left: 1.5rem;
+}
+
+.top-level-ul ul li::before {
+    content: "•";
+    color: #4ecdc4;
+    position: absolute;
+    left: 0;
+}
+
+.top-level-ul a {
+    color: #2c3e50;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: block;
+    padding: 0.3rem 0;
+}
+
+.top-level-ul a:hover {
+    color: #4ecdc4;
+    transform: translateX(5px);
+}
+
+/* Validation screenshot styling */
+.validation-screenshot {
+    width: 600px;
+    height: auto;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Back to top link */
+.top {
+    text-align: center;
+    margin: 2rem 0;
+}
+
+.top a {
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: #1a4567;
+    color: white;
+    border-radius: 4px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.top a:hover {
+    background-color: #4ecdc4;
+}

@@ -1,0 +1,165 @@
+/* Base Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+  color: #333;
+  background-color: #f8f9fa;
+}
+
+/* Image Header Section */
+.image-container {
+  position: relative;
+  margin: 2rem 0;
+}
+
+.contetnt-img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(0.8);
+  position: relative; /* Ensure the image is positioned */
+  z-index: 1; /* Lower z-index for the image */
+}
+
+.text-on-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-size: 3.5rem;
+  font-weight: 700;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+  z-index: 2; /* Higher z-index to bring text to the front */
+}
+
+.text-on-image-2 {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  color: white;
+  font-size: 1.2rem;
+  z-index: 2; /* Higher z-index to bring text to the front */
+}
+
+/* Main Content Styles */
+.content-post {
+  text-align: center;
+  margin: 3rem auto;
+  max-width: 1200px;
+  padding: 0 2rem;
+}
+
+.content-post h1 {
+  font-size: 2.8rem;
+  color: #1a4567; /* Dark blue */
+  margin-bottom: 1rem;
+}
+
+.content-post h3 {
+  font-size: 1.4rem;
+  color: #4ecdc4; /* Teal */
+  font-weight: 400;
+  margin-bottom: 2rem;
+}
+
+/* Consistent Image Styling for .content-post and .content-image */
+.content-post img,
+.content-image {
+  width: 100%;
+  max-width: 800px;
+  height: auto;
+  border-radius: 8px;
+  margin: 2rem 0;
+  display: block; /* Ensures the image is centered */
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Paragraph Content */
+.contents-para {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 0 2rem 4rem;
+}
+
+.contents-para p {
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+.unordered-con {
+  list-style: none;
+  padding: 0;
+  margin: 2rem 0;
+  border-left: 3px solid #4ecdc4; /* Teal */
+  padding-left: 1rem;
+}
+
+.unordered-con li {
+  margin: 0.8rem 0;
+}
+
+.unordered-con a {
+  color: #1a4567; /* Dark blue */
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.unordered-con a:hover {
+  color: #4ecdc4; /* Teal */
+}
+
+/* Interactive Elements */
+.back-to-top {
+  display: inline-block;
+  padding: 0.8rem 1.5rem;
+  background-color: #1a4567; /* Dark blue */
+  color: white;
+  border-radius: 4px;
+  text-decoration: none;
+  margin: 2rem 0;
+  transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+  background-color: #4ecdc4; /* Teal */
+}
+
+.author {
+  color: #666;
+  font-style: italic;
+  margin-top: 2rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .text-on-image {
+      font-size: 2rem;
+  }
+  
+  .content-post h1 {
+      font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contetnt-img {
+      height: 300px;
+  }
+  
+  .text-on-image {
+      font-size: 1.5rem;
+  }
+  
+  .content-post h1 {
+      font-size: 1.8rem;
+  }
+}

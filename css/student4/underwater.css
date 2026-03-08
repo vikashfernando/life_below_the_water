@@ -1,0 +1,121 @@
+ /* Underwater Scene Styles */
+ .global-underwater-scene {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    background: linear-gradient(to bottom, rgba(21, 149, 211, 0.1), rgb(208 220 226 / 20%));
+    overflow: hidden;
+    animation: fadeIn 1.8s cubic-bezier(0.215, 0.61, 0.355, 1) 0.05s forwards;
+    opacity: 0;
+    will-change: transform, opacity;
+    pointer-events: none;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+.content-container {
+    position: relative;
+    z-index: 1;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    margin: 20px;
+    padding: 20px;
+}
+
+/* Jellyfish */
+.jellyfish {
+    width: 50px;
+    height: auto;
+    position: absolute;
+    top: 100%;
+    animation: floatUp 15s linear infinite;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-100vh) translateY(-100%);
+    }
+}
+
+/* Bubbles */
+.bubble {
+    position: absolute;
+    top: 100%;
+    height: auto;
+    animation: bubbleRise linear infinite;
+    pointer-events: none;
+}
+
+.bubble--small {
+    width: 20px;
+    color: rgba(255, 255, 255, 0.2);
+}
+
+.bubble--large {
+    width: 32px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+@keyframes bubbleRise {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-110vh) translateY(90%);
+    }
+}
+
+/* Fish */
+.fish {
+    position: absolute;
+    height: auto;
+    animation: swimAcross linear infinite;
+    pointer-events: none;
+}
+
+.fish--right-to-left {
+    left: 100%;
+    transform: scaleX(-1);
+    animation-name: swimRightToLeft;
+}
+
+.fish--left-to-right {
+    right: 100%;
+    animation-name: swimLeftToRight;
+}
+
+.fish--small {
+    width: 57px;
+}
+
+.fish--medium {
+    width: 87px;
+}
+
+@keyframes swimLeftToRight {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(100vw) translateX(100%);
+    }
+}
+
+@keyframes swimRightToLeft {
+    from {
+        transform: scaleX(-1) translateX(0);
+    }
+    to {
+        transform: scaleX(-1) translateX(-100vw) translateX(-100%);
+    }
+}

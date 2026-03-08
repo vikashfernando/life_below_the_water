@@ -1,0 +1,444 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+}
+
+/* Hero Section */
+.hero-section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-container {
+    display: flex;
+    max-width: 1200px;
+    gap: 3rem;
+    align-items: center;
+    position: relative;
+    z-index: 10;
+}
+
+.main-logo-container {
+    flex: 1;
+    text-align: center;
+}
+
+.main-logo {
+    width: 100%;
+    max-width: 350px;
+}
+
+.text-container {
+    flex: 1;
+}
+
+h1 {
+    /* color: #4AADE0; */
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+p {
+    color: #5A7B8C;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.explore-btn {
+    display: inline-block;
+    padding: 0.8rem 2rem;
+    background-color: transparent;
+    color: #5A7B8C;
+    border: 2px solid #5A7B8C;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+}
+
+.explore-btn:hover {
+    background-color: #4AADE0;
+    border-color: #4AADE0;
+    color: white;
+}
+
+.logo-text {
+    text-transform: uppercase;
+    color: #5A7B8C;
+    font-weight: bold;
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+    margin-top: 1rem;
+}
+
+/* Info Section */
+.info-section {
+    background-color: #cee2f6;
+    padding: 4rem 2rem;
+    text-align: center;
+    border-top: 4px solid #4AADE0;
+    border-bottom: 4px solid #4AADE0;
+}
+
+.info-section h2 {
+    color: #4AADE0;
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+.info-text {
+    max-width: 800px;
+    margin: 0 auto;
+    color: #5A7B8C;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+/* Features Section */
+.features-section {
+    padding: 4rem 2rem;
+    text-align: center;
+}
+
+.features-section h2 {
+    color: #4AADE0;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+}
+
+.features-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    background-color: #F1F7FD;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 250px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s , box-shadow 0.3s;
+}
+
+.feature-image {
+    width: 100%;
+    height: 150px;
+    background-color: #E1E8F0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-placeholder {
+    width: 60px;
+    height: 60px;
+    background-color: #A9BDC8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+.feature-content {
+    padding: 1.5rem;
+    text-align: left;
+}
+
+.feature-title {
+    color: #5A7B8C;
+    font-weight: bold;
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.feature-description {
+    color: #5A7B8C;
+    font-size: 0.9rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+}
+
+.feature-card:hover {
+    transform: scale(1.05);
+    box-shadow:0 8px 16px rgba(0, 0, 0, 0.2);
+
+}
+
+.action-btn {
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    background-color: transparent;
+    color: #5A7B8C;
+    border: 1px solid #5A7B8C;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.8rem;
+    transition: all 0.3s ease;
+}
+
+.action-btn:hover {
+    background-color: #4AADE0;
+    border-color: #4AADE0;
+    color: white;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .logo-container, .text-container {
+        flex: none;
+        width: 100%;
+    }
+    
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .feature-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+:root {
+    --light-blue: #ecf8ff;
+    --highlight-blue: #d0f0ff;
+    --hover-blue: #c5e8ff;
+    --border-color: #e0f0ff;
+    --dark-blue: #003566;
+    --white: #ffffff;
+}
+
+.table-container {
+    margin-top: 6vw;
+    text-align: center;    
+    padding: 25px;
+    border-radius: 15px;
+    border: 2px solid var(--border-color);  /* Added custom border */
+    box-shadow: 0 10px 30px rgba(0, 119, 182, 0.1);  /* Added modern shadow effect */
+    background-color: var(--white);
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.header p {
+  font-size: 2em;
+}
+
+.subtitle {
+  color: #55a5ea;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+
+.table-logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.table-logo {
+    width: 250px;
+    filter: drop-shadow(0 5px 10px rgba(0, 0, 0, 0.1));
+    transition: transform 0.3s ease;
+}
+
+.table-logo:hover {
+    transform: scale(1.05);
+}
+
+/* New table styles */
+.initiatives-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+}
+
+.initiative-header {
+    background-color: var(--light-blue);
+    padding: 0;
+    border: 1px solid var(--border-color);
+}
+
+.initiative-item {
+    padding: 0;
+    border: 1px solid var(--border-color);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.initiative-item a {
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    color: #333;
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+}
+
+.initiative-item:hover {
+    background-color: var(--hover-blue);
+    transform: scale(1.01);
+    z-index: 1;
+}
+
+.initiative-item.highlight {
+    background-color: var(--highlight-blue);
+}
+
+.marine-emoji {
+    font-size: 1.3rem;
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.card-header {
+    color: black;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+}
+
+.card-header:hover .icon {
+    transform: scale(1.2);
+}
+
+.card-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: 0.5px;
+}
+
+/* Enhanced tooltip styling */
+.tooltip {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.tooltip .tooltip-text {
+    visibility: hidden;
+    width: 160px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 8px 12px;
+    border-radius: 5px;
+    position: absolute;
+    bottom: 125%;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 14px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.tooltip .tooltip-text::after {
+    content: "";
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    margin-left: -5px;
+    border-width: 5px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+}
+
+.tooltip:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* Footer row spanning full table width */
+.initiative-footer {
+    background-color: var(--primary-color);
+    text-align: center;
+    padding: 15px;
+}
+
+.footer-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.footer-link:hover {
+    transform: scale(1.05);
+    text-shadow: 0 0 5px rgba(255,255,255,0.5);
+}
+
+@media (max-width: 768px) {
+    .table-container {
+        padding: 15px;
+        margin-top: 30vw;
+    }
+    
+    .initiatives-table {
+        font-size: 0.9rem;
+    }
+    
+    .marine-emoji {
+        font-size: 1.1rem;
+    }
+    
+    .initiative-item a {
+        padding: 8px;
+    }
+    
+    h2 {
+        margin-bottom: 15px;
+    }
+}

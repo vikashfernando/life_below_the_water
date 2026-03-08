@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sitemap</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/student4/underwater.css">
+    <link rel="stylesheet" href="../css/student4/student4.css">
+    <link rel="icon" type="image/x-icon" href="../images/favicon.ico">
+</head>
+<body>
+    <div class="global-underwater-scene" id="global-underwater-scene"></div>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">Life Below The Water</div>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../pages/home.html" class="nav-link">Home</a></li>
+                <li><a href="../pages/volunteer.html" class="nav-link">Volunteer</a></li>
+                <li><a href="../pages/table.html" class="nav-link">Table</a></li>
+                <li><a href="../pages/profile.html" class="nav-link">User Profile</a></li>
+                <li><a href="../pages/feedback.html" class="nav-link">Feedback</a></li>
+                <li><a href="../pages/team.html" class="nav-link">Team</a></li>
+                <li><a href="../pages/sitemap.html" class="nav-link active">Sitemap</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="header">
+            <p class="subtitle">SITEMAP</p>
+            <h1>Structure of our website</h1>
+        </div>
+
+        <div class="preview" id="preview">
+            <img id="preview-img" src="../images/sitemap/sample.jpg" alt="Preview">
+            <h4 id="preview-title">Sample Title</h4>
+        </div>
+
+        <svg viewBox="0 0 1000 800">
+            <!-- Splash node -->
+            <a href="splash.html" role="link" aria-label="Splash page" class="hover-node" data-title="Splash Page" data-image="../images/sitemap/splash.png">
+                <rect x="450" y="50" width="100" height="60" class="node"></rect>
+                <text x="500" y="85">Splash</text>
+            </a>
+
+            <!-- dotted link to spalsh to home -->
+            <path d="M500 110 L500 160" class="link"></path>
+
+            <!-- Home node -->
+            <a href="home.html" role="link" aria-label="Home page" class="hover-node" data-title="Home Page" data-image="../images/sitemap/home.png">
+                <rect x="450" y="160" width="100" height="60" class="node"></rect>
+                <text x="500" y="195">Home</text>
+            </a>
+
+            <!-- dotted links -->
+            <path d="M500 220 L95 320" class="link"></path>  <!-- to Volunteer -->
+            <path d="M500 220 L240 320" class="link"></path> <!-- to Table -->
+            <path d="M500 220 L380 320" class="link"></path> <!-- to User Profile -->
+            <path d="M500 220 L500 320" class="link"></path> <!-- to Content -->
+            <path d="M500 220 L620 320" class="link"></path> <!-- to Feedback -->
+            <path d="M500 220 L740 320" class="link"></path> <!-- to Team -->
+            <path d="M500 220 L870 320" class="link"></path> <!-- to Sitemap -->
+
+            <!-- main section -->
+            <a href="volunteer.html" class="hover-node" data-title="Volunteer" data-image="../images/sitemap/volunteer.png">
+                <rect x="45" y="320" width="100" height="60" class="node"></rect>
+                <text x="95" y="355">Volunteer</text>
+            </a>
+
+            <a href="table.html" class="hover-node" data-title="Table" data-image="../images/sitemap/table.png">
+                <rect x="190" y="320" width="100" height="60" class="node"></rect>
+                <text x="240" y="355">Table</text>
+            </a>
+
+            <a href="profile.html" class="hover-node" data-title="User Profile" data-image="../images/sitemap/profile.png">
+                <rect x="330" y="320" width="100" height="60" class="node"></rect>
+                <text x="380" y="355">User Profile</text>
+            </a>
+
+            <a href="#" class="hover-node" data-title="Content" data-image="../images/sitemap/sample.png">
+                <rect x="450" y="320" width="100" height="60" class="node"></rect>
+                <text x="500" y="355">Content</text>
+            </a>
+
+            <a href="feedback.html" class="hover-node" data-title="Feedback" data-image="../images/sitemap/feedback.png">
+                <rect x="570" y="320" width="100" height="60" class="node"></rect>
+                <text x="620" y="355">Feedback</text>
+            </a>
+
+            <a href="team.html" class="hover-node" data-title="Team" data-image="../images/sitemap/team.png">
+                <rect x="690" y="320" width="100" height="60" class="node"></rect>
+                <text x="740" y="355">Team</text>
+            </a>
+
+            <a href="sitemap.html" class="hover-node" data-title="Sitemap" data-image="../images/sitemap/sitemap.png">
+                <rect x="820" y="320" width="100" height="60" class="node"></rect>
+                <text x="870" y="355">Sitemap</text>
+            </a>
+
+            <!-- Content subpages links -->
+            <path d="M500 380 L500 430" class="link"></path>
+            <path d="M500 480 L500 530" class="link"></path>
+            <path d="M500 580 L500 630" class="link"></path>
+            <path d="M500 680 L500 730" class="link"></path>
+
+            <!-- Content subpages nodes -->
+            <a href="../content/content_ST1.html" class="hover-node" data-title="Content 01" data-image="../images/sitemap/content01.png">
+                <rect x="450" y="430" width="100" height="50" class="node"></rect>
+                <text x="500" y="460">Content 01</text>
+            </a>
+
+            <a href="../content/content_ST2.html" class="hover-node" data-title="Content 02" data-image="../images/sitemap/content02.png">
+                <rect x="450" y="530" width="100" height="50" class="node"></rect>
+                <text x="500" y="560">Content 02</text>
+            </a>
+
+            <a href="../content/content_ST3.html" class="hover-node" data-title="Content 03" data-image="../images/sitemap/content03.png">
+                <rect x="450" y="630" width="100" height="50" class="node"></rect>
+                <text x="500" y="660">Content 03</text>
+            </a>
+
+            <a href="../content/content_ST4.html" class="hover-node" data-title="Content 04" data-image="../images/sitemap/content04.png">
+                <rect x="450" y="730" width="100" height="50" class="node"></rect>
+                <text x="500" y="760">Content 04</text>
+            </a>
+
+            <!-- Team subpages links -->
+            <path d="M740 380 L740 430" class="link"></path>
+            <path d="M740 480 L740 530" class="link"></path>
+            <path d="M740 580 L740 630" class="link"></path>
+            <path d="M740 680 L740 730" class="link"></path>
+
+            <!-- Team subpages nodes -->
+            <a href="../editors/pageEditor_ST1.html" class="hover-node" data-title="Student 01" data-image="../images/sitemap/student01.png">
+                <rect x="690" y="430" width="100" height="50" class="node"></rect>
+                <text x="740" y="460">Student 01</text>
+            </a>
+
+            <a href="../editors/pageEditor_ST2.html" class="hover-node" data-title="Student 02" data-image="../images/sitemap/student02.png">
+                <rect x="690" y="530" width="100" height="50" class="node"></rect>
+                <text x="740" y="560">Student 02</text>
+            </a>
+
+            <a href="../editors/pageEditor_ST3.html" class="hover-node" data-title="Student 03" data-image="../images/sitemap/student03.png">
+                <rect x="690" y="630" width="100" height="50" class="node"></rect>
+                <text x="740" y="660">Student 03</text>
+            </a>
+
+            <a href="../editors/pageEditor_ST4.html" class="hover-node" data-title="Student 04" data-image="../images/sitemap/student04.png">
+                <rect x="690" y="730" width="100" height="50" class="node"></rect>
+                <text x="740" y="760">Student 04</text>
+            </a>
+        </svg>
+    </div>
+    <footer class="footer">
+        <!-- Logo and social icons section -->
+        <div class="footer-logo">
+            <img src="../images/footer-logo.png" alt="Life Below The Water" class="logo-image">
+            
+            <div class="social-icons">
+                <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="social-icon"><i class="fas fa-times"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+            </div>            
+        </div>
+        
+        <!-- Links sections (without Useful Links) -->
+        <div class="footer-links">
+            <!-- Website Links column -->
+            <div class="link-column">
+                <h3 class="column-title">Website Links</h3>
+                <ul>
+                    <li><a href="../pages/home.html">Home</a></li>
+                    <li><a href="../pages/volunteer.html">Volunteer</a></li>
+                    <li><a href="../pages/table.html">Table</a></li>
+                    <li><a href="../pages/profile.html">User Profile</a></li>
+                    <li><a href="../pages/feedback.html">Feedback</a></li>
+                    <li><a href="../pages/team.html">Team</a></li>
+                    <li><a href="../pages/sitemap.html">Sitemap</a></li>
+                </ul>
+            </div>
+            
+            <!-- Content Pages column -->
+            <div class="link-column">
+                <h3 class="column-title">Content Pages</h3>
+                <ul>
+                    <li><a href="../content/content_ST1.html">Content 01</a></li>
+                    <li><a href="../content/content_ST2.html">Content 02</a></li>
+                    <li><a href="../content/content_ST3.html">Content 03</a></li>
+                    <li><a href="../content/content_ST4.html">Content 04</a></li>
+                </ul>
+            </div>
+            
+            <!-- Student Pages column -->
+            <div class="link-column">
+                <h3 class="column-title">Student Pages</h3>
+                <ul>
+                    <li><a href="../editors/pageEditor_ST1.html">Student 01</a></li>
+                    <li><a href="../editors/pageEditor_ST2.html">Student 02</a></li>
+                    <li><a href="../editors/pageEditor_ST3.html">Student 03</a></li>
+                    <li><a href="../editors/pageEditor_ST4.html">Student 04</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <!-- Bottom copyright and editor link -->
+        <div class="footer-bottom">
+            <div>Copyright © 2025 Team G1</div>
+            <div><a href="../editors/pageEditor_ST4.html" style="color: #777; text-decoration: none;">student's 4-page editor</a></div>
+        </div>
+    </footer>
+    <script src="../js/script.js"></script>
+    <script src="../js/sitemap.js"></script>
+    <script src="../js/underwater.js"></script>
+</body>
+</html>
